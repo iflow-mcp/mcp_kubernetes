@@ -6,8 +6,8 @@ Proporciona herramientas para interactuar con clusters de Kubernetes
 import os
 from typing import Optional
 from mcp.server.fastmcp import FastMCP
-from tools import *
-from config import logger, load_kube_config, get_available_contexts, get_current_context, set_default_context
+from mcp_kubernetes.tools import *
+from mcp_kubernetes.config import logger, load_kube_config, get_available_contexts, get_current_context, set_default_context
 
 # Configuración del servidor
 SERVER_NAME = os.getenv("MCP_SERVER_NAME", "Kubernetes MCP Server")

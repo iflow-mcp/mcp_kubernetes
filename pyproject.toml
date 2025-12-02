@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "mcp-kubernetes"
+name = "iflow-mcp_mcp-kubernetes"
 version = "0.1.0"
 license = {text = "MIT"}
 classifiers = [
@@ -20,6 +20,9 @@ dependencies = [
     "pydantic>=2.0.0",
     "pyyaml>=6.0"
 ]
+
+[project.scripts]
+mcp-kubernetes = "mcp_kubernetes.main:main"
 
 [project.optional-dependencies]
 dev = [
